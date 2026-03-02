@@ -1,0 +1,99 @@
+:root {
+  /* Colors */
+  --primaryblue-800: rgba(57, 64, 160, 1);
+  --primaryblue-500: rgba(57, 64, 160, 1);
+  --primaryblue-300: rgba(70, 89, 202, 1);
+  --primaryblue-100: rgba(225, 231, 248, 1);
+  --primaryblue-900: rgba(24, 27, 67, 1);
+  --primaryblue-50: rgba(242, 244, 252, 1);
+  
+  --secondarycolor-1: rgba(35, 31, 32, 1);
+  --shadeswhite: rgba(255, 255, 255, 1);
+  --shadesblack: rgba(0, 0, 0, 1);
+  
+  --neutral-900: rgba(2, 6, 23, 1);
+  --neutral-800: rgba(25, 29, 35, 1);
+  --neutral-600: rgba(75, 87, 104, 1);
+  --neutral-500: rgba(100, 116, 139, 1);
+  --neutral-400: rgba(148, 163, 184, 1);
+  --neutral-300: rgba(203, 213, 225, 1);
+  --neutral-200: rgba(226, 232, 240, 1);
+  --neutral-100: rgba(241, 245, 249, 1);
+  --neutral-50: rgba(247, 248, 249, 1);
+  
+  --yellow-600: rgba(217, 119, 6, 1);
+  --yellow-500: rgba(245, 158, 11, 1);
+  --yellow-400: rgba(251, 191, 36, 1);
+  --yellow-300: rgba(252, 211, 77, 1);
+  --yellow-200: rgba(253, 230, 138, 1);
+  
+  --successgreen-500: rgba(16, 185, 129, 1);
+  --successgreen-200: rgba(167, 243, 208, 1);
+  --error-600: rgba(220, 38, 38, 1);
+  
+  --dark-mode900: rgba(20, 23, 31, 1);
+
+  /* Typography */
+  --heading-h1-bold-font-family: "Gilroy-Bold", Helvetica;
+  --heading-h1-bold-font-weight: 700;
+  --heading-h1-bold-font-size: 48px;
+  --heading-h1-bold-letter-spacing: 1.92px;
+  --heading-h1-bold-line-height: 64px;
+  --heading-h1-bold-font-style: normal;
+
+  --sub-heading-h1-bold-font-family: "Gilroy-Bold", Helvetica;
+  --sub-heading-h1-bold-font-weight: 700;
+  --sub-heading-h1-bold-font-size: 24px;
+  --sub-heading-h1-bold-letter-spacing: 0.48px;
+  --sub-heading-h1-bold-line-height: 32px;
+  --sub-heading-h1-bold-font-style: normal;
+
+  --sub-heading-h2-bold-font-family: "Gilroy-Bold", Helvetica;
+  --sub-heading-h2-bold-font-weight: 700;
+  --sub-heading-h2-bold-font-size: 20px;
+  --sub-heading-h2-bold-letter-spacing: 0.4px;
+  --sub-heading-h2-bold-line-height: 28px;
+  --sub-heading-h2-bold-font-style: normal;
+
+  --sub-heading-h2-regular-font-family: "Gilroy-Regular", Helvetica;
+  --sub-heading-h2-regular-font-weight: 400;
+  --sub-heading-h2-regular-font-size: 20px;
+  --sub-heading-h2-regular-letter-spacing: 0.4px;
+  --sub-heading-h2-regular-line-height: 28px;
+  --sub-heading-h2-regular-font-style: normal;
+
+  --paragraph-p1-regular-font-family: "Gilroy-Regular", Helvetica;
+  --paragraph-p1-regular-font-weight: 400;
+  --paragraph-p1-regular-font-size: 18px;
+  --paragraph-p1-regular-letter-spacing: 0.36px;
+  --paragraph-p1-regular-line-height: 24px;
+  --paragraph-p1-regular-font-style: normal;
+
+  --paragraph-p2-bold-font-family: "Gilroy-Bold", Helvetica;
+  --paragraph-p2-bold-font-weight: 700;
+  --paragraph-p2-bold-font-size: 16px;
+  --paragraph-p2-bold-letter-spacing: 0.32px;
+  --paragraph-p2-bold-line-height: 24px;
+  --paragraph-p2-bold-font-style: normal;
+
+  --paragraph-p2-regular-font-family: "Gilroy-Regular", Helvetica;
+  --paragraph-p2-regular-font-weight: 400;
+  --paragraph-p2-regular-font-size: 16px;
+  --paragraph-p2-regular-letter-spacing: 0.32px;
+  --paragraph-p2-regular-line-height: 24px;
+  --paragraph-p2-regular-font-style: normal;
+
+  --paragraph-p3-bold-font-family: "Gilroy-Bold", Helvetica;
+  --paragraph-p3-bold-font-weight: 700;
+  --paragraph-p3-bold-font-size: 14px;
+  --paragraph-p3-bold-letter-spacing: 0.28px;
+  --paragraph-p3-bold-line-height: 20px;
+  --paragraph-p3-bold-font-style: normal;
+
+  --paragraph-p3-regular-font-family: "Gilroy-Regular", Helvetica;
+  --paragraph-p3-regular-font-weight: 400;
+  --paragraph-p3-regular-font-size: 14px;
+  --paragraph-p3-regular-letter-spacing: 0.28px;
+  --paragraph-p3-regular-line-height: 20px;
+  --paragraph-p3-regular-font-style: normal;
+}
